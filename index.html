@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeFitness | Ballina</title>
+  <link rel="stylesheet" href="cssstyle.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Life<span>Fitness</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Hap menynë">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Ballina</a></li>
+          <li><a href="planet.html">Planet & Stërvitjet</a></li>
+          <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+          <li><a href="coming-soon.html">Aplikacioni</a></li>
+          <li><a href="login.html" class="btn-nav-outline">Hyr</a></li>
+          <li><a href="register.html" class="btn-nav-red">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-slider" aria-label="Prezantimi kryesor">
+      <div class="slides-wrapper" id="slidesWrapper">
+        <article class="slide active" style="background-image: linear-gradient(rgba(17, 17, 17, 0.72), rgba(17, 17, 17, 0.72)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=80');">
+          <div class="container slide-content">
+            <span class="badge-red">MIRËSEVINI NË LIFEFITNESS</span>
+            <h1>Transformo Trupin dhe Energjinë Tënde</h1>
+            <p>Platforma moderne për menaxhimin e anëtarësimit, planeve ditore të stërvitjes dhe progresit tënd fizik.</p>
+            <div class="hero-actions">
+              <a href="register.html" class="btn btn-primary">Regjistrohu Tani</a>
+              <a href="planet.html" class="btn btn-secondary">Shiko Planet</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide" style="background-image: linear-gradient(rgba(17, 17, 17, 0.72), rgba(17, 17, 17, 0.72)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=80');">
+          <div class="container slide-content">
+            <span class="badge-red">PLAN DITOR SIPAS DATËS</span>
+            <h1>Stërvitje e Personalizuar për Çdo Ditë</h1>
+            <p>Ndiq ushtrimet e strukturuara ditore të përshtatura sipas objektivave dhe kalendarit tënd personal.</p>
+            <div class="hero-actions">
+              <a href="coming-soon.html?funksioni=Plani%20Ditor%20i%20St%C3%ABrvitjes" class="btn btn-primary">Hap Planin Ditor</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide" style="background-image: linear-gradient(rgba(17, 17, 17, 0.72), rgba(17, 17, 17, 0.72)), url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1400&q=80');">
+          <div class="container slide-content">
+            <span class="badge-red">GJURMIMI I FITNESIT</span>
+            <h1>Mat Çdo Hap dhe Çdo Rezultat</h1>
+            <p>Regjistro kaloritë, peshat e ngritura dhe kohëzgjatjen e stërvitjes direkt nga profili yt në LifeFitness.</p>
+            <div class="hero-actions">
+              <a href="coming-soon.html?funksioni=Gjurmimi%20i%20Fitnesit" class="btn btn-primary">Fillo Gjurmimin</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <button class="slider-arrow prev" id="prevSlide" aria-label="Slajdi i mëparshëm">&#10094;</button>
+      <button class="slider-arrow next" id="nextSlide" aria-label="Slajdi tjetër">&#10095;</button>
+      <div class="slider-dots" id="sliderDots">
+        <button class="dot active" data-index="0" aria-label="Slajdi 1"></button>
+        <button class="dot" data-index="1" aria-label="Slajdi 2"></button>
+        <button class="dot" data-index="2" aria-label="Slajdi 3"></button>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2>Funksionet e Aplikacionit <span class="text-red">LifeFitness</span></h2>
+          <p>Zgjidh njërin nga modulet e mëposhtme për të eksploruar mjetet tona digjitale të fitnesit.</p>
+        </div>
+
+        <div class="flex-grid">
+          <article class="feature-card">
+            <div class="card-tag">Moduli 01</div>
+            <h3>Gjurmimi i Fitnesit</h3>
+            <p>Monitoro progresin ditor, kaloritë e djegura dhe rekordet personale në kohë reale.</p>
+            <a href="coming-soon.html?funksioni=Gjurmimi%20i%20Fitnesit" class="btn btn-outline-dark">Hap Funksionin &rarr;</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-tag">Moduli 02</div>
+            <h3>Plani Ditor sipas Datës</h3>
+            <p>Zgjidh datën në kalendar dhe shiko programin e dedikuar të ushtrimeve për atë ditë.</p>
+            <a href="coming-soon.html?funksioni=Plani%20Ditor%20sipas%20Dat%C3%ABs" class="btn btn-outline-dark">Hap Funksionin &rarr;</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-tag">Moduli 03</div>
+            <h3>Menaxhimi i Profilit</h3>
+            <p>Përditëso të dhënat fizike (peshën, gjatësinë, objektivat) dhe statusin e anëtarësimit.</p>
+            <a href="coming-soon.html?funksioni=Menaxhimi%20i%20Profilit" class="btn btn-outline-dark">Hap Funksionin &rarr;</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-tag">Moduli 04</div>
+            <h3>Rezervimi i Seancave</h3>
+            <p>Rezervo oraret me trajnerët personalë ose klasat grupore të kardios dhe forcës.</p>
+            <a href="coming-soon.html?funksioni=Rezervimi%20i%20Seancave" class="btn btn-outline-dark">Hap Funksionin &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-light">
+      <div class="container content-with-aside">
+        <div class="main-column">
+          <h2>Pse të zgjedhësh LifeFitness?</h2>
+          <p>LifeFitness kombinon pajisjet moderne të palestrës me një sistem të thjeshtë digjital që e bën stërvitjen të organizuar dhe të matshme.</p>
+          <ul class="check-list">
+            <li>Pajisje profesionale për kardio, forcë dhe stërvitje funksionale.</li>
+            <li>Regjistrim i shpejtë online dhe zgjedhje fleksibile e pakove mujore.</li>
+            <li>Akses i dedikuar në planet ditore të ushtrimeve për çdo nivel.</li>
+          </ul>
+          <a href="register.html" class="btn btn-primary">Krijo Llogarinë Tënde</a>
+        </div>
+
+        <aside class="info-aside">
+          <h3>Orari i Palestrës</h3>
+          <p><strong>E Hënë – E Premte:</strong> 06:00 – 23:00</p>
+          <p><strong>E Shtunë:</strong> 08:00 – 21:00</p>
+          <p><strong>E Diel:</strong> 09:00 – 18:00</p>
+          <hr>
+          <p class="aside-note">Anëtarët e regjistruar kanë qasje të plotë në të gjitha zonat e stërvitjes.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Life<span>Fitness</span></a>
+        <p>Fuqia, disiplina dhe shëndeti në një vend të vetëm.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigimi</h4>
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="planet.html">Planet & Stërvitjet</a></li>
+          <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+          <li><a href="coming-soon.html">Aplikacioni</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Llogaria</h4>
+        <ul>
+          <li><a href="login.html">Hyr në Llogari</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 LifeFitness. Të gjitha të drejtat e rezervuara.</p>
+    </div>
+  </footer>
+
+  <script src="jsscript.js"></script>
+</body>
+</html>

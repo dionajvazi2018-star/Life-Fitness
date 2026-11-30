@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeFitness | Regjistrohu</title>
+  <link rel="stylesheet" href="cssstyle.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Life<span>Fitness</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Hap menynë">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="planet.html">Planet & Stërvitjet</a></li>
+          <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+          <li><a href="coming-soon.html">Aplikacioni</a></li>
+          <li><a href="login.html" class="btn-nav-outline">Hyr</a></li>
+          <li><a href="register.html" class="btn-nav-red active">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="auth-section">
+      <div class="container auth-wrapper">
+        <div class="auth-card auth-card-wide">
+          <h1>Regjistrohu në <span class="text-red">LifeFitness</span></h1>
+          <p class="auth-subtitle">Plotëso formularin e mëposhtëm për të hapur anëtarësimin tënd.</p>
+
+          <form id="registerForm" class="auth-form" novalidate>
+            <!-- Fusha Text -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">Emri</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Shkruaj emrin" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Mbiemri</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Shkruaj mbiemrin" required>
+              </div>
+            </div>
+
+            <!-- Fusha Email & Text (Telefoni) -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regEmail">Adresa Email</label>
+                <input type="email" id="regEmail" name="email" placeholder="emri@shembull.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Numri i Telefonit</label>
+                <input type="text" id="phone" name="phone" placeholder="+383 44 000 000" required>
+              </div>
+            </div>
+
+            <!-- Fusha Select -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="membershipPlan">Pakoja e Anëtarësimit</label>
+                <select id="membershipPlan" name="membershipPlan" required>
+                  <option value="">-- Zgjidh pakon --</option>
+                  <option value="bazike">Pakoja Bazike (25€ / muaj)</option>
+                  <option value="pro">Pakoja Pro (40€ / muaj)</option>
+                  <option value="vip">Pakoja VIP (65€ / muaj)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="fitnessGoal">Synimi Kryesor</label>
+                <select id="fitnessGoal" name="fitnessGoal" required>
+                  <option value="">-- Zgjidh synimin --</option>
+                  <option value="humbje-peshe">Humbje peshe & Kardio</option>
+                  <option value="mase-muskulore">Rritje e masës muskulore</option>
+                  <option value="kondicion">Mbajtje e formës fizike</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Fusha Radio -->
+            <div class="form-group">
+              <label>Niveli i Përvojës në Fitnes</label>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="experience" value="fillestar" checked> Fillestar
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="experience" value="mesatar"> Mesatar
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="experience" value="avancuar"> Avancuar
+                </label>
+              </div>
+            </div>
+
+            <!-- Fusha Password me Show/Hide -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regPassword">Fjalëkalimi</label>
+                <div class="password-wrapper">
+                  <input type="password" id="regPassword" name="password" placeholder="Minimum 6 karaktere" required>
+                  <button type="button" class="toggle-password" data-target="regPassword">Shfaq</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="confirmPassword">Konfirmo Fjalëkalimin</label>
+                <div class="password-wrapper">
+                  <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Përsërit fjalëkalimin" required>
+                  <button type="button" class="toggle-password" data-target="confirmPassword">Shfaq</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Fusha Checkbox -->
+            <div class="form-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="termsCheck" required>
+                Pranoj kushtet e përdorimit dhe rregulloren e palestrës LifeFitness.
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="newsletterCheck">
+                Dëshiroj të marr këshilla javore për stërvitje dhe ushqim.
+              </label>
+            </div>
+
+            <p id="registerMessage" class="form-message" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary btn-full">Përfundo Regjistrimin</button>
+          </form>
+
+          <p class="auth-footer-text">
+            Ke tashmë një llogari? <a href="login.html" class="link-red">Hyr këtu</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Life<span>Fitness</span></a>
+        <p>Fuqia, disiplina dhe shëndeti në një vend të vetëm.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigimi</h4>
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="planet.html">Planet & Stërvitjet</a></li>
+          <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+          <li><a href="coming-soon.html">Aplikacioni</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Llogaria</h4>
+        <ul>
+          <li><a href="login.html">Hyr në Llogari</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 LifeFitness. Të gjitha të drejtat e rezervuara.</p>
+    </div>
+  </footer>
+
+  <script src="jsscript.js"></script>
+</body>
+</html>
